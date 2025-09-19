@@ -11,7 +11,9 @@ import SwiftUI
 struct Liquid_Button_AnimationApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            LiquidEffectView {
+                print("Hello, World!")
+            }
         }
     }
 }
